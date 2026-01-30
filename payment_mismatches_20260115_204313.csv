@@ -1,0 +1,2 @@
+Transaction ID,Customer ID,Resolution Method,Email,Phone,Amount,Frontend Status,Backend Status,Mismatch Type,Severity,Action Required,Frontend Error,Backend Error,Date
+TXN1767874497795,CRN-25-00000265,direct_crn,user@example.com,7678744977,399.0,success,,INFO: Frontend success but no backend confirmation,LOW,MONITOR,,,2026-01-08 17:45:59.260044

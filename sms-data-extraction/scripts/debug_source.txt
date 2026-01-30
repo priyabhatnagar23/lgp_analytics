@@ -1,0 +1,2 @@
+First customer record: ['CRN-25-00000001', 'Isha Reddy', None, '9140516470', '4f785cc7-d458-4d3c-b6f0-558f97515398', 'Registered', 'LGP Mobile', 'B2C', datetime.datetime(2025, 11, 10, 17, 27, 40, 896780), datetime.datetime(2025, 11, 10, 17, 27, 40, 896780), datetime.datetime(2026, 1, 27, 8, 41, 1, 985000)]
+Source field val: B2C

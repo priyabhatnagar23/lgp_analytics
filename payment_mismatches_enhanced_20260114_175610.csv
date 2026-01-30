@@ -1,0 +1,3 @@
+Transaction ID,Customer ID,Customer Match Method,Email,Phone,Amount,Frontend Status,Backend Status,Mismatch Type,Severity,Frontend Error,Backend Error,Date,Action Required
+2e121,,unresolved,amishra@lionsgate.com,9369443445,299.0,success,,INFO: Frontend success but no backend log,LOW,,,2026-01-06 13:24:35.280464,INVESTIGATE MANUALLY
+TXN1767874497795,CRN-25-00000265,direct_crn,user@example.com,7678744977,399.0,success,,INFO: Frontend success but no backend log,LOW,,,2026-01-08 17:45:59.260044,REFUND OR GRANT SUBSCRIPTION
