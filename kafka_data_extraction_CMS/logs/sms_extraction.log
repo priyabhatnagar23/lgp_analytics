@@ -1,0 +1,136 @@
+2026-01-27 14:10:53,018 - INFO - ================================================================================
+2026-01-27 14:10:53,089 - INFO - SMS DATA EXTRACTION STARTED - COMPLETE FIELD EXTRACTION
+2026-01-27 14:10:53,125 - INFO - ================================================================================
+2026-01-27 14:10:53,156 - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-27 14:10:56,443 - INFO -  Connected to MongoDB database: sms_analytics
+2026-01-27 14:11:01,071 - INFO -  Starting Customer extraction...
+2026-01-27 14:11:01,078 - INFO -  Fetching Customer (limit: 1000)
+2026-01-27 14:11:01,981 - INFO -  Fetched 255 records from Customer
+2026-01-27 14:11:03,722 - INFO -  Customer extraction complete:
+2026-01-27 14:11:03,741 - INFO -    - Inserted: 255
+2026-01-27 14:11:03,771 - INFO -    - Updated: 0
+2026-01-27 14:11:03,821 - INFO -    - Total processed: 255
+2026-01-27 14:11:03,854 - INFO -    - Fields per record: 78
+2026-01-27 14:11:05,306 - INFO -  Starting Item extraction...
+2026-01-27 14:11:05,312 - INFO -  Fetching Item (limit: 1000)
+2026-01-27 14:11:05,365 - INFO -  Fetched 5 records from Item
+2026-01-27 14:11:05,466 - INFO -  Item extraction complete:
+2026-01-27 14:11:05,471 - INFO -    - Inserted: 5
+2026-01-27 14:11:05,473 - INFO -    - Updated: 0
+2026-01-27 14:11:05,473 - INFO -    - Total processed: 5
+2026-01-27 14:11:05,473 - INFO -    - Fields per record: 87
+2026-01-27 14:11:06,615 - INFO -  Starting PayU Frontend Success Response extraction...
+2026-01-27 14:11:06,617 - INFO -  Fetching PayU Frontend Success Response (limit: 1000)
+2026-01-27 14:11:06,692 - INFO -  Fetched 3 records from PayU Frontend Success Response
+2026-01-27 14:11:06,715 - INFO -  PayU Frontend Success Response extraction complete:
+2026-01-27 14:11:06,716 - INFO -    - Inserted: 3
+2026-01-27 14:11:06,717 - INFO -    - Updated: 0
+2026-01-27 14:11:06,718 - INFO -    - Total processed: 3
+2026-01-27 14:11:06,719 - INFO -    - Fields per record: 29
+2026-01-27 14:11:08,584 - INFO -  Starting PayU Frontend Failure Response extraction...
+2026-01-27 14:11:08,590 - INFO -  Fetching PayU Frontend Failure Response (limit: 1000)
+2026-01-27 14:11:08,671 - INFO -  Fetched 8 records from PayU Frontend Failure Response
+2026-01-27 14:11:08,709 - INFO -  PayU Frontend Failure Response extraction complete:
+2026-01-27 14:11:08,710 - INFO -    - Inserted: 8
+2026-01-27 14:11:08,719 - INFO -    - Updated: 0
+2026-01-27 14:11:08,720 - INFO -    - Total processed: 8
+2026-01-27 14:11:08,721 - INFO -    - Fields per record: 16
+2026-01-27 14:11:11,332 - INFO -  Starting PayU Payment Intent extraction...
+2026-01-27 14:11:11,333 - INFO -  Fetching PayU Payment Intent (limit: 1000)
+2026-01-27 14:11:11,533 - INFO -  Fetched 829 records from PayU Payment Intent
+2026-01-27 14:11:18,814 - INFO -  PayU Payment Intent extraction complete:
+2026-01-27 14:11:18,814 - INFO -    - Inserted: 829
+2026-01-27 14:11:18,814 - INFO -    - Updated: 0
+2026-01-27 14:11:18,814 - INFO -    - Total processed: 829
+2026-01-27 14:11:18,814 - INFO -    - Fields per record: 17
+2026-01-27 14:11:21,355 - INFO -  Starting PayU Success and Failure Log extraction...
+2026-01-27 14:11:21,355 - INFO -  Fetching PayU Success and Failure Log (limit: 1000)
+2026-01-27 14:11:21,442 - INFO -  Fetched 23 records from PayU Success and Failure Log
+2026-01-27 14:11:21,524 - INFO -  PayU Success and Failure Log extraction complete:
+2026-01-27 14:11:21,525 - INFO -    - Inserted: 23
+2026-01-27 14:11:21,525 - INFO -    - Updated: 0
+2026-01-27 14:11:21,525 - INFO -    - Total processed: 23
+2026-01-27 14:11:21,525 - INFO -    - Fields per record: 57
+2026-01-27 14:11:22,537 - INFO - ================================================================================
+2026-01-27 14:11:22,538 - INFO -  EXTRACTION COMPLETE
+2026-01-27 14:11:22,539 - INFO -  Total records processed: 1123
+2026-01-27 14:11:22,541 - INFO -  Time taken: 29.38 seconds
+2026-01-27 14:11:22,541 - INFO -  Database: sms_analytics
+2026-01-27 14:11:22,541 - INFO - ================================================================================
+2026-01-27 14:11:22,541 - INFO - 
+ MongoDB Collections Created:
+2026-01-27 14:11:23,788 - INFO -    - customers: 255 documents
+2026-01-27 14:11:23,795 - INFO -    - subscription_plans: 5 documents
+2026-01-27 14:11:23,800 - INFO -    - payment_success: 3 documents
+2026-01-27 14:11:23,810 - INFO -    - payment_failure: 8 documents
+2026-01-27 14:11:23,820 - INFO -    - payment_intent: 829 documents
+2026-01-27 14:11:23,824 - INFO -    - payu_logs: 23 documents
+2026-01-27 14:11:23,879 - INFO - MongoDB connection closed
+2026-01-30 12:39:18,391 - INFO - ================================================================================
+2026-01-30 12:39:18,398 - INFO - SMS DATA EXTRACTION STARTED - COMPLETE FIELD EXTRACTION
+2026-01-30 12:39:18,399 - INFO - ================================================================================
+2026-01-30 12:39:18,399 - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-30 12:39:18,837 - INFO -  Connected to MongoDB database: sms_analytics
+2026-01-30 12:39:18,899 - INFO -  Starting Customer extraction...
+2026-01-30 12:39:18,900 - INFO -  Fetching Customer (limit: 1000)
+2026-01-30 12:39:19,737 - INFO -  Fetched 256 records from Customer
+2026-01-30 12:39:20,187 - INFO -  Customer extraction complete:
+2026-01-30 12:39:20,188 - INFO -    - Inserted: 1
+2026-01-30 12:39:20,188 - INFO -    - Updated: 255
+2026-01-30 12:39:20,188 - INFO -    - Total processed: 256
+2026-01-30 12:39:20,189 - INFO -    - Fields per record: 78
+2026-01-30 12:39:21,210 - INFO -  Starting Item extraction...
+2026-01-30 12:39:21,215 - INFO -  Fetching Item (limit: 1000)
+2026-01-30 12:39:21,302 - INFO -  Fetched 5 records from Item
+2026-01-30 12:39:21,360 - INFO -  Item extraction complete:
+2026-01-30 12:39:21,360 - INFO -    - Inserted: 0
+2026-01-30 12:39:21,373 - INFO -    - Updated: 5
+2026-01-30 12:39:21,396 - INFO -    - Total processed: 5
+2026-01-30 12:39:21,397 - INFO -    - Fields per record: 87
+2026-01-30 12:39:22,433 - INFO -  Starting PayU Frontend Success Response extraction...
+2026-01-30 12:39:22,434 - INFO -  Fetching PayU Frontend Success Response (limit: 1000)
+2026-01-30 12:39:22,597 - INFO -  Fetched 3 records from PayU Frontend Success Response
+2026-01-30 12:39:22,654 - INFO -  PayU Frontend Success Response extraction complete:
+2026-01-30 12:39:22,656 - INFO -    - Inserted: 0
+2026-01-30 12:39:22,673 - INFO -    - Updated: 3
+2026-01-30 12:39:22,688 - INFO -    - Total processed: 3
+2026-01-30 12:39:22,688 - INFO -    - Fields per record: 29
+2026-01-30 12:39:23,739 - INFO -  Starting PayU Frontend Failure Response extraction...
+2026-01-30 12:39:23,741 - INFO -  Fetching PayU Frontend Failure Response (limit: 1000)
+2026-01-30 12:39:23,858 - INFO -  Fetched 9 records from PayU Frontend Failure Response
+2026-01-30 12:39:23,901 - INFO -  PayU Frontend Failure Response extraction complete:
+2026-01-30 12:39:23,906 - INFO -    - Inserted: 1
+2026-01-30 12:39:23,909 - INFO -    - Updated: 8
+2026-01-30 12:39:23,915 - INFO -    - Total processed: 9
+2026-01-30 12:39:23,917 - INFO -    - Fields per record: 16
+2026-01-30 12:39:24,936 - INFO -  Starting PayU Payment Intent extraction...
+2026-01-30 12:39:24,937 - INFO -  Fetching PayU Payment Intent (limit: 1000)
+2026-01-30 12:39:25,188 - INFO -  Fetched 830 records from PayU Payment Intent
+2026-01-30 12:39:25,530 - INFO -  PayU Payment Intent extraction complete:
+2026-01-30 12:39:25,530 - INFO -    - Inserted: 1
+2026-01-30 12:39:25,531 - INFO -    - Updated: 829
+2026-01-30 12:39:25,531 - INFO -    - Total processed: 830
+2026-01-30 12:39:25,531 - INFO -    - Fields per record: 17
+2026-01-30 12:39:26,548 - INFO -  Starting PayU Success and Failure Log extraction...
+2026-01-30 12:39:26,549 - INFO -  Fetching PayU Success and Failure Log (limit: 1000)
+2026-01-30 12:39:26,646 - INFO -  Fetched 23 records from PayU Success and Failure Log
+2026-01-30 12:39:26,667 - INFO -  PayU Success and Failure Log extraction complete:
+2026-01-30 12:39:26,668 - INFO -    - Inserted: 0
+2026-01-30 12:39:26,669 - INFO -    - Updated: 23
+2026-01-30 12:39:26,669 - INFO -    - Total processed: 23
+2026-01-30 12:39:26,670 - INFO -    - Fields per record: 57
+2026-01-30 12:39:27,677 - INFO - ================================================================================
+2026-01-30 12:39:27,677 - INFO -  EXTRACTION COMPLETE
+2026-01-30 12:39:27,677 - INFO -  Total records processed: 1126
+2026-01-30 12:39:27,679 - INFO -  Time taken: 9.28 seconds
+2026-01-30 12:39:27,679 - INFO -  Database: sms_analytics
+2026-01-30 12:39:27,679 - INFO - ================================================================================
+2026-01-30 12:39:27,679 - INFO - 
+ MongoDB Collections Created:
+2026-01-30 12:39:27,893 - INFO -    - customers: 256 documents
+2026-01-30 12:39:27,896 - INFO -    - subscription_plans: 5 documents
+2026-01-30 12:39:27,904 - INFO -    - payment_success: 13 documents
+2026-01-30 12:39:27,909 - INFO -    - payment_failure: 11 documents
+2026-01-30 12:39:27,917 - INFO -    - payment_intent: 831 documents
+2026-01-30 12:39:27,921 - INFO -    - payu_logs: 34 documents
+2026-01-30 12:39:27,927 - INFO - MongoDB connection closed

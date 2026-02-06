@@ -124,8 +124,8 @@ def create_tables(client):
         'content_metadata': """
             CREATE TABLE IF NOT EXISTS content_metadata
             (
+                asset_id String,
                 document_id String,
-                asset_id Nullable(String),
                 asset_name Nullable(String),
                 asset_type Nullable(String),
                 vod_type Nullable(String),
@@ -149,7 +149,6 @@ def create_tables(client):
                 updated_at DateTime DEFAULT now(),
                 
                 INDEX idx_doc document_id TYPE bloom_filter GRANULARITY 4,
-                INDEX idx_asset asset_id TYPE bloom_filter GRANULARITY 4,
                 INDEX idx_name asset_name TYPE bloom_filter GRANULARITY 4,
                 INDEX idx_type asset_type TYPE set(10) GRANULARITY 4,
                 INDEX idx_vod vod_type TYPE set(10) GRANULARITY 4,
@@ -158,8 +157,8 @@ def create_tables(client):
                 INDEX idx_genre primary_genre TYPE set(100) GRANULARITY 4
             )
             ENGINE = ReplacingMergeTree(updated_at)
-            PRIMARY KEY (document_id)
-            ORDER BY (document_id, ifNull(asset_id, ''))
+            PRIMARY KEY (asset_id)
+            ORDER BY (asset_id, document_id)
         """,
         
         # ===== SESSION SUMMARY TABLE =====

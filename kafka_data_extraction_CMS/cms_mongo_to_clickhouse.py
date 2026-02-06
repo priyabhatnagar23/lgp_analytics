@@ -574,6 +574,8 @@ def aggregate_content_performance_summary(clickhouse_client):
     print("\n[AGGREGATE] Aggregating Content Performance Summary...")
     
     try:
+        clickhouse_client.command("TRUNCATE TABLE content_performance_summary")
+
         query = """
         INSERT INTO content_performance_summary
         SELECT
@@ -581,7 +583,6 @@ def aggregate_content_performance_summary(clickhouse_client):
             any(c.asset_name) as asset_name,
             any(c.asset_type) as asset_type,
             any(c.vod_type) as vod_type,
-            
             any(c.studio_name) as studio_name,
             any(c.primary_language) as primary_language,
             any(c.primary_genre) as primary_genre,
@@ -592,14 +593,14 @@ def aggregate_content_performance_summary(clickhouse_client):
             uniqExact(v.user_id) as total_unique_viewers,
             countIf(v.event_type = 'play') as total_views,
             0 as total_minutes_consumed,
-            
             min(v.event_date) as first_view_date,
             max(v.event_date) as last_view_date,
-            
             now() as created_at,
             now() as updated_at
-        FROM video_events_raw FINAL v
-        LEFT JOIN content_metadata FINAL c ON v.content_id = c.asset_id
+        FROM (SELECT * FROM video_events_raw FINAL) v
+        LEFT JOIN (SELECT * FROM content_metadata FINAL) c 
+            ON v.content_id = c.asset_id 
+            OR concat('M_', v.content_id) = c.asset_id
         WHERE v.content_id != 'unknown'
         GROUP BY v.content_id
         """

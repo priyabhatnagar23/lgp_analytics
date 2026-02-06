@@ -1,0 +1,1420 @@
+2026-01-23 12:52:17,374 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-23 12:52:18,234 - __main__ - INFO - Creating indexes...
+2026-01-23 12:52:19,013 - __main__ - INFO - Creating Kafka consumer...
+2026-01-23 12:52:19,014 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-23 12:52:19,015 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-23 12:52:19,015 - __main__ - INFO - Topics: video-player-events-raw, content_update, sms.cms.customers
+2026-01-23 12:52:19,027 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-23 12:52:19,034 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-23 12:52:19,036 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-23 12:52:19,569 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-23 12:52:19,569 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-23 12:52:19,570 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update', 'sms.cms.customers')
+2026-01-23 12:52:19,571 - __main__ - INFO - ================================================================================
+2026-01-23 12:52:19,571 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS - REAL-TIME PROCESSING
+2026-01-23 12:52:19,571 - __main__ - INFO - ================================================================================
+2026-01-23 12:52:19,571 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update', 'sms.cms.customers']
+2026-01-23 12:52:19,571 - __main__ - INFO - Real-time aggregation: ENABLED
+2026-01-23 12:52:19,571 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-23 12:52:19,571 - __main__ - INFO - ================================================================================
+2026-01-23 12:52:20,954 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-23 12:52:20,958 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-23 12:52:20,958 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-23 12:52:25,625 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-23 12:52:25,626 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-23 12:52:25,627 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-23 12:52:25,628 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-23 12:52:25,631 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-23 12:52:25,636 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-23 12:52:25,739 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-23 12:52:29,230 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-23 12:52:29,592 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 1
+2026-01-23 12:52:29,593 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='video-player-events-raw', partition=2)]
+2026-01-23 12:52:29,594 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='video-player-events-raw', partition=2), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='content_update', partition=0), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=1)} for group cms-analytics-consumer-group
+2026-01-23 12:56:18,487 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:18,856 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:18,966 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,085 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,309 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,419 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,530 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,642 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,752 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,865 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:19,976 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:20,086 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:20,307 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:20,640 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:20,861 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:20,972 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:21,084 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:21,197 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:33,360 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:33,470 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:33,578 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:34,016 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:34,455 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:34,565 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:35,766 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:35,875 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:35,985 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,094 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,204 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,313 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,424 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,532 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,635 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,745 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,852 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:36,954 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,068 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,171 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,384 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,501 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,617 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,817 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:37,918 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,034 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,142 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,359 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,470 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,582 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,795 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:38,898 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:39,003 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:39,114 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:56:39,227 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,204 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,562 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,673 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,783 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,891 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:34,999 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,112 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,222 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,332 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,443 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,554 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,664 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,788 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:35,910 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,016 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,120 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,252 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,363 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,580 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,692 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:36,911 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,022 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,237 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,447 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,566 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,773 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:37,993 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,211 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,321 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,432 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,558 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,680 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:38,893 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,010 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,235 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,348 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,558 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,784 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:39,892 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,002 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,111 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,328 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,442 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,549 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,658 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,764 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:40,882 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,000 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,129 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,342 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,458 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,676 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,793 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:41,909 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,015 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,129 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,239 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,481 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,599 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,814 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:42,936 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,049 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,263 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,485 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,710 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,834 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:43,950 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,066 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,172 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,280 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,391 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,604 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,708 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:44,824 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,033 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,249 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,353 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,468 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,584 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,795 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:45,905 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,016 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,129 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,233 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,449 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,663 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:46,915 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,028 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,132 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,249 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,359 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,465 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,578 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,696 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,809 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:47,917 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,033 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,149 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,265 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,386 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,613 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,754 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,865 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:48,972 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,182 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,299 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,511 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,630 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,740 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:49,909 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:50,065 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:50,174 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:50,288 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:51,424 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:51,552 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 12:58:51,768 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:01,105 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:01,592 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:01,718 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:01,839 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:01,960 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,073 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,190 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,299 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,515 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,629 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,741 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:02,957 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,173 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,406 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,513 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,622 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,745 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,869 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:03,990 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,096 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,204 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,315 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,424 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,533 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,641 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,752 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:04,858 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,071 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,176 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,283 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,396 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,604 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,720 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,826 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:05,936 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,145 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,363 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,503 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,612 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,824 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:06,934 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,048 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,259 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,369 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,477 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,588 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,696 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,819 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:07,928 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:08,096 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:08,442 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:08,771 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:08,887 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,114 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,222 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,339 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,454 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,666 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,773 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,888 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:13:09,999 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:22,667 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,010 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,121 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,247 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,361 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,469 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,579 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,689 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,805 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:23,914 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,143 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,261 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,398 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,513 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,626 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,728 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:24,946 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,060 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,292 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,510 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,744 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,861 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:25,975 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:26,187 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:26,291 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:26,409 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:28:26,546 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:35:17,633 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:35:18,572 - __main__ - INFO - Content inserted: A Kid in Aladdin's Palace
+2026-01-23 13:37:20,601 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:21,697 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,200 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,312 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,578 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,689 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,797 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:22,906 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,124 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,234 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,457 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,676 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,788 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:23,899 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,119 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,229 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,342 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,453 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,622 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:37:24,930 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:24,045 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:24,947 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:25,173 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:25,377 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:25,490 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:25,694 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:25,894 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:26,110 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:26,313 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:38:26,489 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 13:39:42,091 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:39:42,388 - __main__ - INFO - Content inserted: Dumb and Dumber To
+2026-01-23 13:40:19,587 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:40:19,895 - __main__ - INFO - Content inserted: Little Italy
+2026-01-23 13:40:53,695 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:40:53,856 - __main__ - INFO - Content inserted: A Kid in King Arthur's Court
+2026-01-23 13:41:15,613 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:41:15,690 - __main__ - INFO - Content inserted: Dune
+2026-01-23 13:41:50,478 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:41:50,537 - __main__ - INFO - Content inserted: A Killer Walks Amongst Us
+2026-01-23 13:42:13,792 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:42:13,847 - __main__ - INFO - Content inserted: Thirumalai
+2026-01-23 13:42:32,048 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:42:32,066 - __main__ - INFO - Content inserted: Durga
+2026-01-23 13:42:48,091 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:42:48,104 - __main__ - INFO - Content inserted: Aladdin
+2026-01-23 13:43:18,575 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:43:19,485 - __main__ - INFO - Content inserted: Little Soldiers
+2026-01-23 13:45:06,026 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:45:06,790 - __main__ - INFO - Content inserted: Thor: Tales of Asgard
+2026-01-23 13:45:25,580 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:45:25,646 - __main__ - INFO - Content inserted: Alexander
+2026-01-23 13:45:47,336 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:45:47,531 - __main__ - INFO - Content inserted: Dus
+2026-01-23 13:46:08,927 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:46:09,545 - __main__ - INFO - Content inserted: Sarocharu
+2026-01-23 13:46:39,538 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:46:41,309 - __main__ - INFO - Content inserted: Echoes of Fear
+2026-01-23 13:47:12,551 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:47:15,204 - __main__ - INFO - Content inserted: Algojo
+2026-01-23 13:47:49,367 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:47:50,544 - __main__ - INFO - Content inserted: Three
+2026-01-23 13:48:01,639 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:48:01,749 - __main__ - INFO - Content inserted: Living in Oblivion
+2026-01-23 13:48:40,152 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:48:40,627 - __main__ - INFO - Content inserted: Eega
+2026-01-23 13:49:12,213 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:49:13,990 - __main__ - INFO - Content inserted: Thumbelina
+2026-01-23 13:49:42,862 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:49:42,958 - __main__ - INFO - Content inserted: Ee Rojullo
+2026-01-23 13:50:28,659 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:50:32,507 - __main__ - INFO - Content inserted: Saroja
+2026-01-23 13:50:55,900 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:50:59,199 - __main__ - INFO - Content inserted: Ee Varsham Sakshiga
+2026-01-23 13:51:52,010 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:51:52,186 - __main__ - INFO - Content inserted: Sathruvu
+2026-01-23 13:52:37,403 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:52:37,495 - __main__ - INFO - Content inserted: Alice, Darling
+2026-01-23 13:53:12,917 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:53:13,002 - __main__ - INFO - Content inserted: Tides
+2026-01-23 13:53:28,147 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:53:28,166 - __main__ - INFO - Content inserted: A Lifetime Treasure
+2026-01-23 13:53:42,367 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:53:42,700 - __main__ - INFO - Content inserted: A Little Chaos
+2026-01-23 13:54:03,691 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:54:04,073 - __main__ - INFO - Content inserted: Tiger’s Trigger
+2026-01-23 13:54:24,881 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:54:25,487 - __main__ - INFO - Content inserted: Satya 2
+2026-01-23 13:54:41,670 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:54:41,706 - __main__ - INFO - Content inserted: Ali
+2026-01-23 13:55:52,650 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:55:53,912 - __main__ - INFO - Content inserted: Locked
+2026-01-23 13:56:18,262 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:56:18,875 - __main__ - INFO - Content inserted: Tik Tik Tik
+2026-01-23 13:56:33,748 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:56:33,790 - __main__ - INFO - Content inserted: All About Christmas Eve
+2026-01-23 13:56:56,837 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:56:57,097 - __main__ - INFO - Content inserted: Till Death
+2026-01-23 13:57:16,678 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:57:16,692 - __main__ - INFO - Content inserted: All I See Is You
+2026-01-23 13:57:53,864 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:57:54,541 - __main__ - INFO - Content inserted: Locke
+2026-01-23 13:58:29,568 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:58:30,037 - __main__ - INFO - Content inserted: Till We Meet Again
+2026-01-23 13:59:03,104 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:59:03,833 - __main__ - INFO - Content inserted: Satyabhama
+2026-01-23 13:59:27,301 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:59:27,426 - __main__ - INFO - Content inserted: All I See Is You
+2026-01-23 13:59:47,295 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 13:59:47,369 - __main__ - INFO - Content inserted: Ek Ajnabee
+2026-01-23 14:00:08,570 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:00:11,568 - __main__ - INFO - Content inserted: Timecop
+2026-01-23 14:00:27,942 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:28,692 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:28,806 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:29,160 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:29,592 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:29,708 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:29,809 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,011 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,227 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,329 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,541 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,871 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:30,974 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,090 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,204 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,309 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,411 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,642 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,859 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:31,977 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:32,307 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:32,527 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:32,755 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:32,857 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:33,108 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:00:43,248 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:00:43,479 - __main__ - INFO - Content inserted: All Roads Lead To Rome
+2026-01-23 14:00:54,640 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:01:13,576 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:01:14,639 - __main__ - INFO - Content inserted: Time Freak
+2026-01-23 14:01:33,415 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:01:33,468 - __main__ - INFO - Content inserted: Ek Chalis Ki Last Local
+2026-01-23 14:02:06,235 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:02:06,633 - __main__ - INFO - Content inserted: Lock, Stock and Two Smoking Barrels
+2026-01-23 14:02:37,527 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:02:38,940 - __main__ - INFO - Content inserted: All The Boys Love Mandy Lane
+2026-01-23 14:02:59,039 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:02:59,098 - __main__ - INFO - Content inserted: Tindey
+2026-01-23 14:03:24,763 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:03:24,803 - __main__ - INFO - Content inserted: Ek Hasina Thi
+2026-01-23 14:04:23,928 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:04:24,043 - __main__ - INFO - Content inserted: All the Money in the World
+2026-01-23 14:04:57,538 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:04:57,597 - __main__ - INFO - Content inserted: TMNT
+2026-01-23 14:05:18,524 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:05:18,612 - __main__ - INFO - Content inserted: Ekkees Tareekh Shubh Muhurat
+2026-01-23 14:05:34,798 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:05:34,814 - __main__ - INFO - Content inserted: Tomboy
+2026-01-23 14:05:53,872 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:05:53,929 - __main__ - INFO - Content inserted: Ek Khiladi Ek Haseena
+2026-01-23 14:06:09,347 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:06:09,370 - __main__ - INFO - Content inserted: Alluda Majaka
+2026-01-23 14:06:40,207 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:06:40,275 - __main__ - INFO - Content inserted: Total Siyapaa
+2026-01-23 14:06:59,576 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:07:01,139 - __main__ - INFO - Content inserted: All U Need is Love
+2026-01-23 14:07:21,402 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:07:21,814 - __main__ - INFO - Content inserted: Touch of the Light
+2026-01-23 14:07:57,936 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:07:58,143 - __main__ - INFO - Content inserted: Ek Niranjan
+2026-01-23 14:08:24,296 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:08:24,367 - __main__ - INFO - Content inserted: Amaravathi
+2026-01-23 14:08:51,257 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:08:51,528 - __main__ - INFO - Content inserted: Traffic Signal
+2026-01-23 14:09:48,283 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:09:49,430 - __main__ - INFO - Content inserted: Ek Yoddha Shoorveer
+2026-01-23 14:10:21,748 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:10:22,049 - __main__ - INFO - Content inserted: Saw 3D
+2026-01-23 14:11:36,026 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:11:36,290 - __main__ - INFO - Content inserted: American Assassin
+2026-01-23 14:11:36,294 - __main__ - INFO - Processed 100 messages - Video: 30, Content: 64, Customers: 6
+2026-01-23 14:12:02,907 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:12:02,954 - __main__ - INFO - Content inserted: Traffic
+2026-01-23 14:12:37,154 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:12:37,954 - __main__ - INFO - Content inserted: Saw IV
+2026-01-23 14:12:58,875 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:13:00,061 - __main__ - INFO - Content inserted: American Bandits: Frank and Jesse James
+2026-01-23 14:14:48,234 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:14:48,834 - __main__ - INFO - Content inserted: Eleven
+2026-01-23 14:15:04,257 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:15:04,299 - __main__ - INFO - Content inserted: Traffik
+2026-01-23 14:15:22,202 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:15:23,009 - __main__ - INFO - Content inserted: Saw VI
+2026-01-23 14:15:48,417 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:15:48,711 - __main__ - INFO - Content inserted: Train To Busan
+2026-01-23 14:16:09,730 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:16:09,868 - __main__ - INFO - Content inserted: Eleven - Malayalam
+2026-01-23 14:17:09,516 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:17:12,119 - __main__ - INFO - Content inserted: American Dreams in China
+2026-01-23 14:17:28,304 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:17:28,591 - __main__ - INFO - Content inserted: Elite Squad
+2026-01-23 14:17:49,266 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:49,822 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:49,932 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,040 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,149 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,268 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,494 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,714 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,816 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:50,932 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,043 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,144 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,249 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,365 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,474 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,581 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:51,798 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,025 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,130 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,346 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,570 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,674 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:52,896 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,000 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,216 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,332 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,446 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,549 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,776 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,878 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:53,985 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:54,095 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 14:17:54,587 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:17:54,750 - __main__ - INFO - Content inserted: American Girl
+2026-01-23 14:18:12,851 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:18:12,972 - __main__ - INFO - Content inserted: Logan Lucky
+2026-01-23 14:18:30,460 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:18:30,575 - __main__ - INFO - Content inserted: Train to Pakistan
+2026-01-23 14:18:45,764 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:18:45,820 - __main__ - INFO - Content inserted: Emmanuelle
+2026-01-23 14:19:04,650 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:19:05,456 - __main__ - INFO - Content inserted: LOL
+2026-01-23 14:19:22,014 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:19:22,030 - __main__ - INFO - Content inserted: Emmy Awards 2021
+2026-01-23 14:19:43,591 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:19:43,628 - __main__ - INFO - Content inserted: Trance
+2026-01-23 14:20:42,255 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:20:42,440 - __main__ - INFO - Content inserted: American Hustle
+2026-01-23 14:21:12,472 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:21:12,500 - __main__ - INFO - Content inserted: Emmy Awards 2024 - Live
+2026-01-23 14:21:20,154 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:21:20,171 - __main__ - INFO - Content inserted: Emmy Awards 2024
+2026-01-23 14:21:43,221 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:21:43,376 - __main__ - INFO - Content inserted: Emmy Awards 2024 - Red Carpet
+2026-01-23 14:21:59,857 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:22:00,080 - __main__ - INFO - Content inserted: Empire State
+2026-01-23 14:22:19,976 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:22:19,990 - __main__ - INFO - Content inserted: American Music Awards 2022 - Watch Now
+2026-01-23 14:22:37,117 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:22:37,140 - __main__ - INFO - Content inserted: American Pie
+2026-01-23 14:22:53,616 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:22:53,631 - __main__ - INFO - Content inserted: Employee of the Month
+2026-01-23 14:23:26,387 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:23:26,475 - __main__ - INFO - Content inserted: American Psycho 2
+2026-01-23 14:23:46,146 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:23:46,175 - __main__ - INFO - Content inserted: Encroach
+2026-01-23 14:25:07,838 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:25:07,904 - __main__ - INFO - Content updated: Encroach
+2026-01-23 14:25:24,397 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:25:24,431 - __main__ - INFO - Content inserted: American Psycho
+2026-01-23 14:25:38,872 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:25:38,880 - __main__ - INFO - Content inserted: Transporter 3
+2026-01-23 14:25:54,699 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:25:54,787 - __main__ - INFO - Content inserted: Saw III
+2026-01-23 14:26:12,349 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:26:12,360 - __main__ - INFO - Content inserted: Tree of Life
+2026-01-23 14:26:39,858 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:26:40,184 - __main__ - INFO - Content inserted: American Siege
+2026-01-23 14:27:05,392 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:27:05,549 - __main__ - INFO - Content inserted: Endangered Species
+2026-01-23 14:27:33,384 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:27:33,401 - __main__ - INFO - Content inserted: Ender's Game
+2026-01-23 14:27:54,155 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-23 14:27:54,173 - __main__ - INFO - Content inserted: Triple Threat
+2026-01-23 15:11:50,956 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,282 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,386 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,497 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,640 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,761 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:52,881 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,024 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,145 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,276 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,497 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,688 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,814 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:53,941 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,075 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,203 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,312 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,462 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,582 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:54,877 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:55,067 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:55,453 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:55,763 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:55,994 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:56,272 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:56,577 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:56,891 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,017 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,238 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,356 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,583 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,702 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:57,851 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:58,004 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:58,369 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:58,489 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:58,614 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:58,838 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,050 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,158 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,264 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,377 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,487 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,599 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,708 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,823 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:11:59,931 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,041 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,148 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,261 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,372 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,605 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,714 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:00,924 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,075 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,295 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,406 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,521 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,738 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,861 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:01,989 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,202 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,316 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,423 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,547 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,657 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,768 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:02,922 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,132 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,340 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,460 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,570 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,685 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:03,895 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,136 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,248 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,361 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,481 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,696 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:04,816 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,048 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,310 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,530 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,649 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,759 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:05,887 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:06,265 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:06,492 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:06,720 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:06,863 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,011 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,245 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,372 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,497 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,730 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:07,901 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:08,180 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:08,322 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:08,485 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:08,784 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:08,943 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:12:10,810 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:16,777 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:17,445 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:17,688 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:17,908 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:18,126 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:18,361 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:18,601 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:18,818 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:18,927 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:19,141 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:18:19,250 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:46,843 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,058 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,178 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,313 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,418 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,522 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,739 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,843 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:47,948 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,160 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,372 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,481 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,585 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,697 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,807 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:48,918 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,027 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,236 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,451 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,566 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,677 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:49,901 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,012 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,115 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,229 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,339 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,565 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,682 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,793 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:50,997 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:51,115 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:51,227 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:51,343 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:19:51,545 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:29:18,831 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:15,917 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:16,903 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:17,014 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:17,288 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:17,530 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:17,797 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:18,013 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:18,241 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:18,484 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:18,758 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:18,968 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:19,083 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:19,294 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:19,432 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:19,655 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:19,866 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,087 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,197 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,304 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,443 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,658 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,769 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:20,881 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,090 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,313 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,536 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,650 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,864 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:21,990 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:22,212 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:22,334 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:22,556 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:22,792 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,006 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,235 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,455 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,576 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,819 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:23,999 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:24,219 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:24,439 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:24,671 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:25,007 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:25,237 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:25,503 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:25,749 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:26,086 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:26,409 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:26,621 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:26,854 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:27,069 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:27,214 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:27,406 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:27,626 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:27,872 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:28,090 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:28,221 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:28,457 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:28,579 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:28,802 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:29,020 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:29,248 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:29,468 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:29,695 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:29,973 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:30,186 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:30,402 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:30,651 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:30,778 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:30,895 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:31,008 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:31,130 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:35:31,550 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-23 15:41:18,423 - kafka.coordinator - WARNING - Heartbeat session expired, marking coordinator dead
+2026-01-23 15:41:20,535 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: Heartbeat session expired.
+2026-01-23 15:46:56,913 - kafka.client - WARNING - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]> timed out after 305000 ms. Closing connection.
+2026-01-23 15:46:57,193 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:46:57,535 - kafka.client - WARNING - Node 1 connection failed -- refreshing metadata
+2026-01-23 15:46:57,693 - kafka.consumer.fetcher - ERROR - Fetch to node 1 failed: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:46:58,129 - kafka.coordinator - ERROR - Error sending GroupCoordinatorRequest_v0 to node 1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,242 - kafka.client - WARNING - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]> timed out after 305000 ms. Closing connection.
+2026-01-23 15:46:58,268 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:46:58,297 - kafka.client - WARNING - Node coordinator-1 connection failed -- refreshing metadata
+2026-01-23 15:46:58,318 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,320 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,335 - kafka.coordinator - ERROR - Error sending HeartbeatRequest_v1 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,384 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,409 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 15:46:58,663 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]
+2026-01-23 15:46:58,709 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-01-23 15:47:13,896 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-23 15:47:13,915 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-23 15:47:13,917 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: Node Disconnected.
+2026-01-23 15:47:13,921 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]
+2026-01-23 15:47:13,930 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-01-23 15:47:14,301 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-23 15:47:14,303 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-23 15:47:14,307 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:47:14,311 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:47:14,312 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:47:14,312 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 15:52:03,522 - kafka.coordinator - WARNING - Heartbeat session expired, marking coordinator dead
+2026-01-23 15:52:04,684 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: Heartbeat session expired.
+2026-01-23 16:08:27,350 - kafka.client - WARNING - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]> timed out after 305000 ms. Closing connection.
+2026-01-23 16:08:27,675 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 16:08:27,895 - kafka.consumer.fetcher - ERROR - Fetch to node 1 failed: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 16:08:28,047 - kafka.coordinator - ERROR - Error sending GroupCoordinatorRequest_v0 to node 1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 16:08:28,188 - kafka.client - WARNING - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]> timed out after 305000 ms. Closing connection.
+2026-01-23 16:08:28,296 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 16:08:28,467 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 16:08:28,528 - kafka.coordinator - ERROR - Error sending HeartbeatRequest_v1 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 16:08:28,579 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 16:08:28,808 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-23 16:08:28,884 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-23 20:58:07,819 - kafka.client - WARNING - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]> timed out after 305000 ms. Closing connection.
+2026-01-23 20:58:08,105 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 20:58:08,188 - kafka.coordinator - ERROR - Error sending GroupCoordinatorRequest_v0 to node 1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-23 20:58:08,482 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]
+2026-01-23 20:58:08,632 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-01-23 20:58:17,716 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-23 20:58:17,728 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-23 20:58:17,738 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: Node Disconnected.
+2026-01-23 20:58:17,757 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-23 20:58:17,772 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-23 20:58:20,260 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-23 20:58:20,286 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-23 20:58:20,289 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-23 20:58:20,311 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:04,169 - kafka.client - WARNING - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]> timed out after 305000 ms. Closing connection.
+2026-01-25 14:42:04,839 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:04,989 - kafka.consumer.fetcher - ERROR - Fetch to node 1 failed: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:05,200 - kafka.client - WARNING - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]> timed out after 305000 ms. Closing connection.
+2026-01-25 14:42:05,329 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:05,500 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-25 14:42:05,671 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms.
+2026-01-25 14:42:05,725 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-25 14:42:05,869 - kafka.coordinator - ERROR - Error sending HeartbeatRequest_v1 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-25 14:42:06,142 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-25 14:42:06,471 - kafka.coordinator - ERROR - Error sending OffsetCommitRequest_v2 to node coordinator-1 [[Error 7] RequestTimedOutError: Request timed out after 305000 ms]
+2026-01-25 14:42:06,775 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:06,943 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-25 14:42:06,986 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:07,141 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:07,319 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-25 14:42:07,674 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: [Error 7] RequestTimedOutError: Request timed out after 305000 ms
+2026-01-25 14:42:44,102 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-25 14:42:44,129 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-25 14:42:44,134 - kafka.coordinator - WARNING - Marking the coordinator dead (node coordinator-1) for group cms-analytics-consumer-group: Node Disconnected.
+2026-01-25 14:42:44,171 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]
+2026-01-25 14:42:44,216 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-01-25 14:42:50,409 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-25 14:42:50,410 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-25 14:43:15,048 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 14:43:16,025 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 14:43:27,091 - __main__ - INFO - Consumer stopped by user
+2026-01-25 14:43:27,098 - __main__ - INFO - Running final aggregation...
+2026-01-25 14:43:27,117 - __main__ - INFO - Running real-time aggregation on 30 events...
+2026-01-25 14:43:38,223 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-25 14:43:38,272 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-25 14:44:03,573 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-25 14:44:03,627 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-01-25 14:44:03,634 - __main__ - INFO - Kafka consumer closed
+2026-01-25 14:44:03,635 - __main__ - INFO - ================================================================================
+2026-01-25 14:44:03,636 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-25 14:44:03,637 - __main__ - INFO - Total messages processed: 136
+2026-01-25 14:44:03,637 - __main__ - INFO -   - Video events: 30
+2026-01-25 14:44:03,637 - __main__ - INFO -   - Content updates: 100
+2026-01-25 14:44:03,638 - __main__ - INFO -   - Customer updates: 6
+2026-01-25 14:44:03,639 - __main__ - INFO - ================================================================================
+2026-01-25 14:44:04,005 - __main__ - INFO - MongoDB connection closed
+2026-01-25 18:52:00,705 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-25 18:52:01,146 - __main__ - INFO - Creating indexes...
+2026-01-25 18:52:02,138 - __main__ - INFO - Creating Kafka consumer...
+2026-01-25 18:52:02,138 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-25 18:52:02,139 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-25 18:52:02,139 - __main__ - INFO - Topics: video-player-events-raw, content_update, sms.cms.customers
+2026-01-25 18:52:02,145 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-25 18:52:02,155 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-25 18:52:02,158 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-25 18:52:02,570 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-25 18:52:02,571 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-25 18:52:02,572 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update', 'sms.cms.customers')
+2026-01-25 18:52:02,577 - __main__ - INFO - ================================================================================
+2026-01-25 18:52:02,577 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS - REAL-TIME PROCESSING
+2026-01-25 18:52:02,577 - __main__ - INFO - ================================================================================
+2026-01-25 18:52:02,578 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update', 'sms.cms.customers']
+2026-01-25 18:52:02,578 - __main__ - INFO - Real-time aggregation: ENABLED
+2026-01-25 18:52:02,578 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-25 18:52:02,579 - __main__ - INFO - ================================================================================
+2026-01-25 18:52:03,572 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-25 18:52:03,582 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-25 18:52:03,593 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-25 18:52:10,020 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-25 18:52:10,024 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-25 18:52:10,026 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-25 18:52:10,039 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-25 18:52:10,046 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-25 18:52:10,053 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-25 18:52:10,168 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-25 18:52:14,294 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-25 18:52:14,847 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 1
+2026-01-25 18:52:14,848 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='video-player-events-raw', partition=2)]
+2026-01-25 18:52:14,848 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='video-player-events-raw', partition=2), TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='sms.cms.customers', partition=0)} for group cms-analytics-consumer-group
+2026-01-25 19:01:46,820 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 19:01:47,673 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 19:01:47,890 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 19:01:48,114 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-25 19:27:25,647 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:27:25,868 - __main__ - INFO - Content inserted: A Kid in Aladdin's Palace
+2026-01-25 19:27:46,878 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:27:47,030 - __main__ - INFO - Content inserted: Dumb and Dumber To
+2026-01-25 19:28:08,938 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:28:09,209 - __main__ - INFO - Content updated: Dumb and Dumber To
+2026-01-25 19:28:25,768 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:28:25,856 - __main__ - INFO - Content inserted: Little Italy
+2026-01-25 19:28:41,655 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:28:41,752 - __main__ - INFO - Content inserted: A Kid in King Arthur's Court
+2026-01-25 19:28:58,086 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:28:58,724 - __main__ - INFO - Content inserted: Dune
+2026-01-25 19:29:11,853 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:29:12,183 - __main__ - INFO - Content inserted: A Killer Walks Amongst Us
+2026-01-25 19:29:24,123 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:29:24,147 - __main__ - INFO - Content inserted: Thirumalai
+2026-01-25 19:29:36,161 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:29:36,189 - __main__ - INFO - Content inserted: Durga
+2026-01-25 19:29:47,830 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:29:47,880 - __main__ - INFO - Content inserted: Aladdin
+2026-01-25 19:30:00,837 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-25 19:30:00,864 - __main__ - INFO - Content inserted: Little Soldiers
+2026-01-25 19:31:06,392 - __main__ - INFO - Consumer stopped by user
+2026-01-25 19:31:06,408 - __main__ - INFO - Running final aggregation...
+2026-01-25 19:31:06,413 - __main__ - INFO - Running real-time aggregation on 30 events...
+2026-01-25 19:31:06,751 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-25 19:31:06,776 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-25 19:31:08,167 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-25 19:31:08,217 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-25 19:31:08,226 - __main__ - INFO - Kafka consumer closed
+2026-01-25 19:31:08,227 - __main__ - INFO - ================================================================================
+2026-01-25 19:31:08,228 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-25 19:31:08,229 - __main__ - INFO - Total messages processed: 49
+2026-01-25 19:31:08,229 - __main__ - INFO -   - Video events: 30
+2026-01-25 19:31:08,229 - __main__ - INFO -   - Content updates: 11
+2026-01-25 19:31:08,230 - __main__ - INFO -   - Customer updates: 8
+2026-01-25 19:31:08,230 - __main__ - INFO - ================================================================================
+2026-01-25 19:31:08,302 - __main__ - INFO - MongoDB connection closed
+2026-01-27 11:50:13,474 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-27 11:50:14,782 - __main__ - INFO - Creating indexes...
+2026-01-27 11:50:15,030 - __main__ - INFO - Creating Kafka consumer...
+2026-01-27 11:50:15,032 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-27 11:50:15,033 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-27 11:50:15,034 - __main__ - INFO - Topics: video-player-events-raw, content_update, sms.cms.customers
+2026-01-27 11:50:15,065 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 11:50:15,081 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-27 11:50:15,086 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 11:50:16,018 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-27 11:50:16,020 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-27 11:50:16,026 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update', 'sms.cms.customers')
+2026-01-27 11:50:16,130 - __main__ - INFO - ================================================================================
+2026-01-27 11:50:16,131 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS - REAL-TIME PROCESSING
+2026-01-27 11:50:16,138 - __main__ - INFO - ================================================================================
+2026-01-27 11:50:16,140 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update', 'sms.cms.customers']
+2026-01-27 11:50:16,146 - __main__ - INFO - Real-time aggregation: ENABLED
+2026-01-27 11:50:16,149 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-27 11:50:16,153 - __main__ - INFO - ================================================================================
+2026-01-27 11:50:16,373 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-27 11:50:16,377 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-27 11:50:16,379 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-27 11:50:16,384 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-27 11:50:16,393 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 11:50:16,413 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 11:50:16,417 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 11:50:16,528 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-27 11:50:16,533 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 11:50:16,542 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 11:50:20,435 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-27 11:50:20,446 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 11:50:20,458 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 11:50:20,465 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 11:50:21,978 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 3
+2026-01-27 11:50:21,983 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='video-player-events-raw', partition=2)]
+2026-01-27 11:50:21,987 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='video-player-events-raw', partition=2), TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='sms.cms.customers', partition=0)} for group cms-analytics-consumer-group
+2026-01-27 12:01:43,041 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:01:44,370 - __main__ - INFO - Content inserted: Alexander
+2026-01-27 12:02:22,787 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:02:23,238 - __main__ - INFO - Content inserted: Dus
+2026-01-27 12:04:01,128 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:04:01,347 - __main__ - INFO - Content inserted: Sarocharu
+2026-01-27 12:04:30,565 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:04:30,887 - __main__ - INFO - Content inserted: Echoes of Fear
+2026-01-27 12:04:40,011 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 12:04:40,258 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 12:04:40,487 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 12:04:40,702 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 12:04:40,921 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 12:05:09,998 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:05:10,911 - __main__ - INFO - Content inserted: Algojo
+2026-01-27 12:06:11,649 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:06:14,033 - __main__ - INFO - Content inserted: Three
+2026-01-27 12:09:40,614 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:09:42,702 - __main__ - INFO - Content inserted: Living in Oblivion
+2026-01-27 12:09:54,571 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:09:54,587 - __main__ - INFO - Content inserted: Eega
+2026-01-27 12:10:06,637 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:10:06,650 - __main__ - INFO - Content inserted: Thumbelina
+2026-01-27 12:10:21,613 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:10:21,719 - __main__ - INFO - Content inserted: Ee Rojullo
+2026-01-27 12:10:35,467 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:10:35,543 - __main__ - INFO - Content inserted: Saroja
+2026-01-27 12:10:48,553 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:10:48,614 - __main__ - INFO - Content inserted: Ee Varsham Sakshiga
+2026-01-27 12:11:03,996 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:11:04,125 - __main__ - INFO - Content inserted: Sathruvu
+2026-01-27 12:11:17,463 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:11:17,487 - __main__ - INFO - Content inserted: Alice, Darling
+2026-01-27 12:11:48,406 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:11:48,443 - __main__ - INFO - Content inserted: Tides
+2026-01-27 12:12:06,431 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:12:06,512 - __main__ - INFO - Content inserted: A Lifetime Treasure
+2026-01-27 12:12:22,003 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:12:22,029 - __main__ - INFO - Content inserted: A Little Chaos
+2026-01-27 12:13:16,481 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:13:16,590 - __main__ - INFO - Content inserted: Tiger’s Trigger
+2026-01-27 12:13:28,347 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:13:28,400 - __main__ - INFO - Content inserted: Satya 2
+2026-01-27 12:14:02,631 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 12:14:02,663 - __main__ - INFO - Content inserted: Ali
+2026-01-27 12:15:36,573 - __main__ - INFO - Consumer stopped by user
+2026-01-27 12:15:36,587 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-27 12:15:36,596 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-27 12:15:36,821 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 12:15:36,830 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 12:15:36,834 - __main__ - INFO - Kafka consumer closed
+2026-01-27 12:15:36,837 - __main__ - INFO - ================================================================================
+2026-01-27 12:15:36,837 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-27 12:15:36,837 - __main__ - INFO - Total messages processed: 20
+2026-01-27 12:15:36,838 - __main__ - INFO -   - Video events: 0
+2026-01-27 12:15:36,838 - __main__ - INFO -   - Content updates: 20
+2026-01-27 12:15:36,839 - __main__ - INFO -   - Customer updates: 0
+2026-01-27 12:15:36,839 - __main__ - INFO - ================================================================================
+2026-01-27 12:15:36,878 - __main__ - INFO - MongoDB connection closed
+2026-01-27 13:26:00,321 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-27 13:26:01,100 - __main__ - INFO - Creating indexes...
+2026-01-27 13:26:01,618 - __main__ - INFO - Creating Kafka consumer...
+2026-01-27 13:26:01,618 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-27 13:26:01,620 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-27 13:26:01,621 - __main__ - INFO - Topics: video-player-events-raw, content_update, sms.cms.customers
+2026-01-27 13:26:01,637 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 13:26:01,647 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-27 13:26:01,654 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 13:26:03,148 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-27 13:26:03,149 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-27 13:26:03,152 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update', 'sms.cms.customers')
+2026-01-27 13:26:03,163 - __main__ - INFO - ================================================================================
+2026-01-27 13:26:03,163 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS - REAL-TIME PROCESSING
+2026-01-27 13:26:03,163 - __main__ - INFO - ================================================================================
+2026-01-27 13:26:03,165 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update', 'sms.cms.customers']
+2026-01-27 13:26:03,166 - __main__ - INFO - Real-time aggregation: ENABLED
+2026-01-27 13:26:03,166 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-27 13:26:03,169 - __main__ - INFO - ================================================================================
+2026-01-27 13:26:03,282 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-27 13:26:03,283 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-27 13:26:03,284 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-27 13:26:03,294 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-27 13:26:03,306 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 13:26:03,315 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 13:26:03,318 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 13:26:03,423 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-27 13:26:03,429 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 13:26:03,441 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 13:26:06,889 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-27 13:26:06,893 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-27 13:26:06,898 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-27 13:26:06,899 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 13:26:07,320 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 5
+2026-01-27 13:26:07,321 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='video-player-events-raw', partition=2)]
+2026-01-27 13:26:07,322 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='video-player-events-raw', partition=1), TopicPartition(topic='sms.cms.customers', partition=0), TopicPartition(topic='video-player-events-raw', partition=2), TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=0)} for group cms-analytics-consumer-group
+2026-01-27 13:26:07,792 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,154 - __main__ - INFO - Content inserted: Locked
+2026-01-27 13:26:08,154 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,199 - __main__ - INFO - Content inserted: Tik Tik Tik
+2026-01-27 13:26:08,199 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,220 - __main__ - INFO - Content inserted: All About Christmas Eve
+2026-01-27 13:26:08,224 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,267 - __main__ - INFO - Content inserted: Till Death
+2026-01-27 13:26:08,268 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,301 - __main__ - INFO - Content inserted: All I See Is You
+2026-01-27 13:26:08,303 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,351 - __main__ - INFO - Content inserted: Locke
+2026-01-27 13:26:08,359 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,446 - __main__ - INFO - Content inserted: Till We Meet Again
+2026-01-27 13:26:08,447 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,498 - __main__ - INFO - Content inserted: Satyabhama
+2026-01-27 13:26:08,498 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,520 - __main__ - INFO - Content inserted: All I See Is You
+2026-01-27 13:26:08,522 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,564 - __main__ - INFO - Content inserted: Ek Ajnabee
+2026-01-27 13:26:08,566 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,582 - __main__ - INFO - Content inserted: Timecop
+2026-01-27 13:26:08,594 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,621 - __main__ - INFO - Content inserted: All Roads Lead To Rome
+2026-01-27 13:26:08,622 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:26:08,637 - __main__ - INFO - Content inserted: Time Freak
+2026-01-27 13:27:19,154 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:27:19,570 - __main__ - INFO - Content inserted: Ek Chalis Ki Last Local
+2026-01-27 13:27:37,407 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:27:37,581 - __main__ - INFO - Content inserted: Lock, Stock and Two Smoking Barrels
+2026-01-27 13:28:00,797 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:28:01,293 - __main__ - INFO - Content inserted: All The Boys Love Mandy Lane
+2026-01-27 13:28:22,038 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:28:22,123 - __main__ - INFO - Content inserted: Tindey
+2026-01-27 13:28:39,700 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:28:39,833 - __main__ - INFO - Content inserted: Ek Hasina Thi
+2026-01-27 13:29:00,636 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:29:02,448 - __main__ - INFO - Content inserted: All the Money in the World
+2026-01-27 13:29:18,827 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:29:19,104 - __main__ - INFO - Content inserted: TMNT
+2026-01-27 13:29:47,094 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:29:48,600 - __main__ - INFO - Content inserted: Ekkees Tareekh Shubh Muhurat
+2026-01-27 13:30:04,173 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:30:04,641 - __main__ - INFO - Content inserted: Tomboy
+2026-01-27 13:30:24,635 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:30:25,614 - __main__ - INFO - Content inserted: Ek Khiladi Ek Haseena
+2026-01-27 13:30:39,516 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:30:39,567 - __main__ - INFO - Content inserted: Alluda Majaka
+2026-01-27 13:30:56,751 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:30:56,838 - __main__ - INFO - Content inserted: Total Siyapaa
+2026-01-27 13:31:11,602 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:31:11,633 - __main__ - INFO - Content inserted: All U Need is Love
+2026-01-27 13:31:27,019 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:28,511 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:28,740 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:28,953 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,059 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,176 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,392 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,494 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,608 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,818 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:29,926 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:30,041 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:31:30,146 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 13:32:18,358 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:32:18,647 - __main__ - INFO - Content inserted: Touch of the Light
+2026-01-27 13:32:32,489 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:32:32,519 - __main__ - INFO - Content inserted: Ek Niranjan
+2026-01-27 13:32:52,545 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:32:52,679 - __main__ - INFO - Content inserted: Amaravathi
+2026-01-27 13:33:09,972 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:33:10,003 - __main__ - INFO - Content inserted: Traffic Signal
+2026-01-27 13:33:25,746 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:33:25,939 - __main__ - INFO - Content inserted: Ek Yoddha Shoorveer
+2026-01-27 13:33:46,019 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:33:46,140 - __main__ - INFO - Content inserted: Saw 3D
+2026-01-27 13:34:14,245 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:34:15,215 - __main__ - INFO - Content updated: Saw 3D
+2026-01-27 13:35:06,602 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:35:06,870 - __main__ - INFO - Content inserted: Traffic
+2026-01-27 13:35:23,707 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:35:23,753 - __main__ - INFO - Content inserted: Saw IV
+2026-01-27 13:35:39,543 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:35:39,758 - __main__ - INFO - Content inserted: American Bandits: Frank and Jesse James
+2026-01-27 13:43:35,105 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:43:35,403 - __main__ - INFO - Content inserted: Eleven
+2026-01-27 13:44:43,506 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:44:44,648 - __main__ - INFO - Content inserted: Traffik
+2026-01-27 13:45:28,967 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:45:29,203 - __main__ - INFO - Content inserted: Saw VI
+2026-01-27 13:45:46,998 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:45:47,149 - __main__ - INFO - Content inserted: Train To Busan
+2026-01-27 13:46:05,355 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:46:05,442 - __main__ - INFO - Content inserted: Eleven - Malayalam
+2026-01-27 13:46:21,666 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:46:21,760 - __main__ - INFO - Content inserted: American Dreams in China
+2026-01-27 13:46:39,284 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:46:39,423 - __main__ - INFO - Content inserted: Elite Squad
+2026-01-27 13:47:01,339 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:47:02,195 - __main__ - INFO - Content inserted: American Girl
+2026-01-27 13:47:43,389 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:47:44,781 - __main__ - INFO - Content inserted: Logan Lucky
+2026-01-27 13:48:14,943 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:48:15,107 - __main__ - INFO - Content inserted: Train to Pakistan
+2026-01-27 13:49:16,298 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:49:16,565 - __main__ - INFO - Content inserted: Emmanuelle
+2026-01-27 13:49:37,867 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:49:38,279 - __main__ - INFO - Content inserted: LOL
+2026-01-27 13:49:52,463 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:49:52,615 - __main__ - INFO - Content inserted: Emmy Awards 2021
+2026-01-27 13:50:21,354 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:50:21,489 - __main__ - INFO - Content inserted: Trance
+2026-01-27 13:51:39,043 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:51:39,361 - __main__ - INFO - Content inserted: American Hustle
+2026-01-27 13:53:06,385 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:53:06,548 - __main__ - INFO - Content inserted: Emmy Awards 2024 - Live
+2026-01-27 13:54:09,210 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:54:09,363 - __main__ - INFO - Content inserted: Emmy Awards 2024
+2026-01-27 13:54:43,243 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:54:45,333 - __main__ - INFO - Content inserted: Emmy Awards 2024 - Red Carpet
+2026-01-27 13:54:57,340 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:54:57,394 - __main__ - INFO - Content inserted: Empire State
+2026-01-27 13:55:06,906 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:55:06,930 - __main__ - INFO - Content inserted: American Music Awards 2022 - Watch Now
+2026-01-27 13:55:22,330 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:55:22,445 - __main__ - INFO - Content inserted: American Pie
+2026-01-27 13:55:47,779 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:55:48,021 - __main__ - INFO - Content inserted: Employee of the Month
+2026-01-27 13:55:59,853 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:55:59,902 - __main__ - INFO - Content inserted: American Psycho 2
+2026-01-27 13:56:11,874 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:56:11,924 - __main__ - INFO - Content inserted: Encroach
+2026-01-27 13:56:27,535 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:56:27,585 - __main__ - INFO - Content inserted: Transcendence
+2026-01-27 13:56:52,091 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:56:52,117 - __main__ - INFO - Content inserted: American Psycho
+2026-01-27 13:57:11,311 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:57:11,324 - __main__ - INFO - Content inserted: Transporter 3
+2026-01-27 13:57:34,721 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:57:34,863 - __main__ - INFO - Content inserted: Saw III
+2026-01-27 13:58:12,709 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:58:12,726 - __main__ - INFO - Content inserted: Tree of Life
+2026-01-27 13:58:34,708 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 13:58:34,944 - __main__ - INFO - Content inserted: American Siege
+2026-01-27 14:00:26,491 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:26,864 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,097 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,327 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,535 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,650 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,765 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,872 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:27,983 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,090 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,198 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,308 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,415 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,526 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,640 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,752 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,866 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:28,974 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,082 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,195 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,315 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,532 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,644 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,876 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:29,986 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:30,102 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:30,219 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:30,338 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:30,558 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:00:30,858 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:01:08,385 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:01:09,117 - __main__ - INFO - Content inserted: Endangered Species
+2026-01-27 14:01:47,704 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:01:48,059 - __main__ - INFO - Content inserted: Ender's Game
+2026-01-27 14:02:27,392 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:02:27,783 - __main__ - INFO - Content inserted: Triple Threat
+2026-01-27 14:04:31,198 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:04:31,329 - __main__ - INFO - Content updated: A Kid in Aladdin's Palace
+2026-01-27 14:05:36,079 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:05:36,268 - __main__ - INFO - Content updated: Dumb and Dumber To
+2026-01-27 14:07:36,956 - __main__ - WARNING - Error computing content fields: can't subtract offset-naive and offset-aware datetimes
+2026-01-27 14:07:39,010 - __main__ - INFO - Content updated: Little Italy
+2026-01-27 14:07:48,315 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-27 14:08:40,747 - __main__ - INFO - Consumer stopped by user
+2026-01-27 14:08:40,761 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-27 14:08:40,777 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-27 14:08:41,140 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 14:08:41,152 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-27 14:08:41,160 - __main__ - INFO - Kafka consumer closed
+2026-01-27 14:08:41,163 - __main__ - INFO - ================================================================================
+2026-01-27 14:08:41,164 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-27 14:08:41,168 - __main__ - INFO - Total messages processed: 72
+2026-01-27 14:08:41,168 - __main__ - INFO -   - Video events: 0
+2026-01-27 14:08:41,169 - __main__ - INFO -   - Content updates: 72
+2026-01-27 14:08:41,173 - __main__ - INFO -   - Customer updates: 0
+2026-01-27 14:08:41,176 - __main__ - INFO - ================================================================================
+2026-01-27 14:08:41,225 - __main__ - INFO - MongoDB connection closed
+2026-01-29 12:08:14,661 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-29 12:08:16,222 - __main__ - INFO - Creating indexes...
+2026-01-29 12:08:16,682 - __main__ - INFO - Creating Kafka consumer...
+2026-01-29 12:08:16,682 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-29 12:08:16,682 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-29 12:08:16,683 - __main__ - INFO - Topics: video-player-events-raw, content_update
+2026-01-29 12:08:16,695 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-29 12:08:16,699 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-29 12:08:16,701 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-29 12:08:18,845 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-29 12:08:18,852 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-29 12:08:18,858 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update')
+2026-01-29 12:08:18,902 - __main__ - INFO - ================================================================================
+2026-01-29 12:08:18,908 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS
+2026-01-29 12:08:18,911 - __main__ - INFO - ================================================================================
+2026-01-29 12:08:18,914 - __main__ - INFO - Database: updated_cms_analytics
+2026-01-29 12:08:18,929 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update']
+2026-01-29 12:08:18,932 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-29 12:08:18,941 - __main__ - INFO - ================================================================================
+2026-01-29 12:08:22,333 - kafka.cluster - WARNING - Topic video-player-events-raw is not available during auto-create initialization
+2026-01-29 12:08:22,334 - kafka.cluster - WARNING - Topic content_update is not available during auto-create initialization
+2026-01-29 12:08:22,500 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-29 12:08:22,511 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-29 12:08:22,516 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-29 12:08:29,818 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-29 12:08:29,820 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-29 12:08:29,821 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-29 12:08:29,823 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-29 12:08:29,826 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-29 12:08:29,833 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-29 12:08:29,947 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-29 12:08:33,529 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-29 12:08:33,532 - kafka.coordinator.assignors.range - WARNING - No partition metadata for topic content_update
+2026-01-29 12:08:33,534 - kafka.coordinator.assignors.range - WARNING - No partition metadata for topic video-player-events-raw
+2026-01-29 12:08:34,539 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 1
+2026-01-29 12:08:34,542 - kafka.consumer.subscription_state - INFO - Updated partition assignment: []
+2026-01-29 12:08:34,543 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions set() for group cms-analytics-consumer-group
+2026-01-29 12:08:34,546 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-29 12:08:34,547 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-29 12:08:34,587 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-29 12:08:34,621 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 2
+2026-01-29 12:08:34,622 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=0)]
+2026-01-29 12:08:34,622 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='video-player-events-raw', partition=0), TopicPartition(topic='content_update', partition=0)} for group cms-analytics-consumer-group
+2026-01-29 12:27:01,599 - kafka.coordinator.consumer - WARNING - Auto offset commit failed for group cms-analytics-consumer-group: NodeNotReadyError: coordinator-1
+2026-01-29 13:21:48,688 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-29 13:21:48,694 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-29 13:21:52,268 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-29 13:21:52,390 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-29 13:21:52,408 - __main__ - INFO - Kafka consumer closed
+2026-01-29 13:21:52,408 - __main__ - INFO - 
+================================================================================
+2026-01-29 13:21:52,411 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-29 13:21:52,411 - __main__ - INFO - ================================================================================
+2026-01-29 13:21:52,411 - __main__ - INFO - Total messages processed: 202
+2026-01-29 13:21:52,411 - __main__ - INFO -   - Video events: 101
+2026-01-29 13:21:52,412 - __main__ - INFO -   - Content updates: 101
+2026-01-29 13:21:52,430 - __main__ - INFO - ================================================================================
+2026-01-29 13:21:53,379 - __main__ - INFO - MongoDB connection closed
+2026-01-30 12:02:48,363 - __main__ - INFO - Connecting to MongoDB: mongodb://admin:password123@localhost:27017/
+2026-01-30 12:02:48,538 - __main__ - INFO - Creating indexes...
+2026-01-30 12:02:48,935 - __main__ - INFO - Creating Kafka consumer...
+2026-01-30 12:02:48,935 - __main__ - INFO - Bootstrap servers: ['localhost:9092']
+2026-01-30 12:02:48,936 - __main__ - INFO - Consumer group: cms-analytics-consumer-group
+2026-01-30 12:02:48,936 - __main__ - INFO - Topics: video-player-events-raw, content_update
+2026-01-30 12:02:48,942 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-30 12:02:48,945 - kafka.conn - INFO - Probing node bootstrap-0 broker version
+2026-01-30 12:02:48,947 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-30 12:02:49,540 - kafka.conn - INFO - Broker version identified as 2.5.0
+2026-01-30 12:02:49,540 - kafka.conn - INFO - Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2026-01-30 12:02:49,542 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('video-player-events-raw', 'content_update')
+2026-01-30 12:02:49,543 - __main__ - INFO - ================================================================================
+2026-01-30 12:02:49,543 - __main__ - INFO - KAFKA CONSUMER STARTED - CMS ANALYTICS (UPDATED)
+2026-01-30 12:02:49,543 - __main__ - INFO - ================================================================================
+2026-01-30 12:02:49,543 - __main__ - INFO - Database: updated_cms_analytics
+2026-01-30 12:02:49,543 - __main__ - INFO - Listening to topics: ['video-player-events-raw', 'content_update']
+2026-01-30 12:02:49,547 - __main__ - INFO - Press Ctrl+C to stop
+2026-01-30 12:02:49,547 - __main__ - INFO - ================================================================================
+2026-01-30 12:02:52,053 - kafka.cluster - WARNING - Topic video-player-events-raw is not available during auto-create initialization
+2026-01-30 12:02:52,054 - kafka.cluster - WARNING - Topic content_update is not available during auto-create initialization
+2026-01-30 12:02:52,199 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-30 12:02:52,207 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-30 12:02:52,208 - kafka.conn - INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-30 12:02:57,904 - kafka.cluster - INFO - Group coordinator for cms-analytics-consumer-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9092, rack=None)
+2026-01-30 12:02:57,905 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group cms-analytics-consumer-group
+2026-01-30 12:02:57,905 - kafka.coordinator - INFO - Starting new heartbeat thread
+2026-01-30 12:02:57,907 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-30 12:02:57,909 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-01-30 12:02:57,913 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Connection complete.
+2026-01-30 12:02:58,019 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-30 12:03:01,263 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-30 12:03:01,265 - kafka.coordinator.assignors.range - WARNING - No partition metadata for topic video-player-events-raw
+2026-01-30 12:03:01,265 - kafka.coordinator.assignors.range - WARNING - No partition metadata for topic content_update
+2026-01-30 12:03:01,622 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 1
+2026-01-30 12:03:01,624 - kafka.consumer.subscription_state - INFO - Updated partition assignment: []
+2026-01-30 12:03:01,624 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions set() for group cms-analytics-consumer-group
+2026-01-30 12:03:01,625 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group cms-analytics-consumer-group
+2026-01-30 12:03:01,626 - kafka.coordinator - INFO - (Re-)joining group cms-analytics-consumer-group
+2026-01-30 12:03:01,654 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2026-01-30 12:03:01,668 - kafka.coordinator - INFO - Successfully joined group cms-analytics-consumer-group with generation 2
+2026-01-30 12:03:01,670 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=0)]
+2026-01-30 12:03:01,670 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='content_update', partition=0), TopicPartition(topic='video-player-events-raw', partition=0)} for group cms-analytics-consumer-group
+2026-01-30 12:38:56,568 - kafka.coordinator - INFO - Stopping heartbeat thread
+2026-01-30 12:38:56,594 - kafka.coordinator - INFO - Leaving consumer group (cms-analytics-consumer-group).
+2026-01-30 12:38:58,103 - kafka.conn - INFO - <BrokerConnection node_id=1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-30 12:38:58,107 - kafka.conn - INFO - <BrokerConnection node_id=coordinator-1 host=localhost:9092 <connected> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-01-30 12:38:58,108 - __main__ - INFO - Kafka consumer closed
+2026-01-30 12:38:58,108 - __main__ - INFO - 
+================================================================================
+2026-01-30 12:38:58,108 - __main__ - INFO - CONSUMER SUMMARY
+2026-01-30 12:38:58,108 - __main__ - INFO - ================================================================================
+2026-01-30 12:38:58,108 - __main__ - INFO - Total messages processed: 49
+2026-01-30 12:38:58,109 - __main__ - INFO -   - Video events: 49
+2026-01-30 12:38:58,109 - __main__ - INFO -   - Content updates: 0
+2026-01-30 12:38:58,112 - __main__ - INFO - ================================================================================
+2026-01-30 12:38:58,133 - __main__ - INFO - MongoDB connection closed
